@@ -1,4 +1,3 @@
-````md
 # 🎓 Online Education Information Page
 
 A beginner-friendly HTML project that provides an overview of online education, its benefits, and a comparison between online and traditional learning. The project also demonstrates the use of navigation links, tables, lists, and basic CSS styling.
@@ -23,10 +22,7 @@ A beginner-friendly HTML project that provides an overview of online education, 
 ```
 Online-Education-Information/
 │
-├── index.html
-├── home.html
-├── contact.html
-├── resources.html
+├── blog_main_page.html
 └── README.md
 ```
 
@@ -46,7 +42,7 @@ This project was created to practice:
 ## 🚀 How to Run
 
 1. Download or clone this repository.
-2. Open `index.html` in any web browser.
+2. Open `blog_main_page.html` in any web browser.
 3. Use the navigation menu and links to explore the webpage.
 
 ## 📌 Future Improvements
@@ -65,4 +61,3 @@ This project was created to practice:
 ---
 
 This project was created to practice HTML and CSS fundamentals while learning how to build informative and well-structured webpages.
-````
